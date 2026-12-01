@@ -962,3 +962,33 @@ body.home-page .hero-link-copy small {
   body.home-page .hero-link-copy strong { font-size: .72rem; }
   body.home-page .hero-link-copy small { font-size: .62rem; }
 }
+
+.discord-widget {
+  display: flex;
+  justify-content: center;
+}
+
+.discord-widget iframe {
+  display: block;
+  max-width: 100%;
+  border: 1px solid rgba(201, 243, 106, .22);
+  border-radius: 12px;
+  background: rgba(13, 18, 15, .98);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, .05),
+    0 16px 36px rgba(0, 0, 0, .22);
+  transition: border-color .25s ease, box-shadow .25s ease;
+}
+
+.discord-widget iframe:hover {
+  border-color: rgba(201, 243, 106, .55);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, .07),
+    0 20px 42px rgba(0, 0, 0, .32);
+}
+
+/* Hide the custom cursor while over the iframe */
+body.cursor-over-embed #cursor,
+body.cursor-over-embed #cursor-ring {
+  opacity: 0;
+}
