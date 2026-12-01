@@ -233,6 +233,12 @@ require __DIR__ . '/../partials/site-footer.php';
     }
   });
 
+  const embed = document.querySelector('.discord-widget iframe');
+  if (embed) {
+    embed.addEventListener('mouseenter', () => document.body.classList.add('cursor-over-embed'));
+    embed.addEventListener('mouseleave', () => document.body.classList.remove('cursor-over-embed'));
+  }
+
   const MC_API    = 'https://api.mcsrvstat.us/2/mc.laggy.world:25565';
   const HUMAN_KEY = 'laggyworld.s2.humanVerified';
   const INTRO_KEY = 'laggyworld.introSeen';
