@@ -93,6 +93,36 @@
     </div>
   </section>
 
+
+      <?php
+  $discordId     = '1480226106375147694';
+  $discordTheme  = 'dark';
+  $discordSrc    = 'https://discord.com/widget?' . http_build_query([
+      'id'    => $discordId,
+      'theme' => $discordTheme,
+  ]);
+  ?>
+  <section class="section" id="community">
+    <div class="container">
+      <div class="text-center section-spaced--compact">
+        <div class="section-label">Our community</div>
+        <h2 class="section-title">Hang out on <span>Discord</span></h2>
+        <p class="section-sub section-sub--centered">See who's online right now and jump into the conversation.</p>
+      </div>
+      <div class="discord-widget">
+        <iframe
+          src="<?= htmlspecialchars($discordSrc, ENT_QUOTES, 'UTF-8') ?>"
+          title="Laggy World Discord server"
+          width="350"
+          height="500"
+          loading="lazy"
+          allowtransparency="true"
+          frameborder="0"
+          sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>
+      </div>
+    </div>
+  </section>
+
   <section class="section">
     <div class="container">
       <div class="text-center section-spaced">
